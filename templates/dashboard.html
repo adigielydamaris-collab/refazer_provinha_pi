@@ -1,13 +1,6 @@
-{% load static %}
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dashboard</title>
-    <link rel="stylesheet" href="{% static 'css/dashboard.css' %}">
-</head>
-<body>
+{% extends 'base.html' %}
+
+{% block content %}
     <div class="dashboard-layout">
         <!-- Header Superior -->
         <header class="top-header">
@@ -101,5 +94,4 @@
             </div>
         </main>
     </div>
-</body>
-</html>
+{% endblock %}
